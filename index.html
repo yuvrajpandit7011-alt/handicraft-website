@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yuvraj Handicrafts | Premium Indian Handicrafts Export</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#f8f5f0;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+    background:#1e1e1e;
+    color:white;
+}
+
+header h2{
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+nav a{
+    color:white;
+    margin-left:30px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#d4af37;
+}
+
+/* HERO SECTION */
+.hero{
+    height:95vh;
+    background:url('https://images.unsplash.com/photo-1598300056391-8b33e9f8c49b') center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    position:relative;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+    position:relative;
+    z-index:1;
+    color:white;
+}
+
+.hero h1{
+    font-size:3.5rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    padding:15px 40px;
+    background:#d4af37;
+    color:black;
+    text-decoration:none;
+    font-weight:600;
+    border-radius:40px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+/* USE CASE SECTION */
+.section{
+    padding:80px;
+    text-align:center;
+}
+
+.section h2{
+    font-size:2.2rem;
+    margin-bottom:50px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:40px;
+}
+
+.card{
+    position:relative;
+    overflow:hidden;
+    border-radius:15px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+.card:hover img{
+    transform:scale(1.1);
+}
+
+.card-title{
+    position:absolute;
+    bottom:20px;
+    left:20px;
+    color:white;
+    font-size:1.4rem;
+    font-weight:600;
+}
+
+/* WHY CHOOSE US */
+.features{
+    background:#fff;
+    padding:80px;
+    text-align:center;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:40px;
+}
+
+.feature{
+    padding:20px;
+}
+
+.feature h3{
+    color:#d4af37;
+}
+
+/* FOOTER */
+footer{
+    background:#1e1e1e;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+footer a{
+    color:#d4af37;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>YUVRAJ HANDICRAFTS</h2>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="products.html">Products</a>
+<a href="why-choose-us.html">Why Choose Us</a>
+<a href="certifications.html">Certifications</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Premium Indian Handicrafts for Global Buyers</h1>
+<p>Wooden Art • Metal Art • Home Decor • Bulk Export Orders</p>
+<a href="#contact" class="btn">Request Export Quote</a>
+</div>
+</section>
+
+<section class="section">
+<h2>Where Our Handicrafts Shine</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?luxury-living-room,decor">
+<div class="card-title">Luxury Living Room Decor</div>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?wooden-wall-art,interior">
+<div class="card-title">Premium Wall Styling</div>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?metal-home-decor">
+<div class="card-title">Elegant Table Decor</div>
+</div>
+
+</div>
+</section>
+
+<section class="features">
+<h2>Why Choose Us</h2>
+<div class="feature-grid">
+
+<div class="feature">
+<h3>Bulk Orders</h3>
+<p>Large quantity export orders available.</p>
+</div>
+
+<div class="feature">
+<h3>Premium Quality</h3>
+<p>Handcrafted excellence with global standards.</p>
+</div>
+
+<div class="feature">
+<h3>Worldwide Shipping</h3>
+<p>Exporting to USA & Europe.</p>
+</div>
+
+</div>
+</section>
+
+<footer id="contact">
+<p>📞 <a href="tel:+918605649309">8605649309</a></p>
+<p>📧 <a href="mailto:yuvrajpandit7011@gmail.com">yuvrajpandit7011@gmail.com</a></p>
+<p>India | Export Worldwide</p>
+<p>© 2026 Yuvraj Handicrafts</p>
+</footer>
+
+</body>
+</html>
